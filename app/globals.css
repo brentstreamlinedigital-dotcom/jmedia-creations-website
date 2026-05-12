@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(0.129 0.042 264.695); /* Slate 950 */
+  --color-foreground: oklch(0.985 0.002 247.858);
+  --color-primary: oklch(0.8 0.15 85); /* Gold #e9c349 approximately */
+  --color-accent: oklch(0.9 0.1 85); /* #ffe2ab */
+  
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui;
+  --font-serif: var(--font-serif), ui-serif, Georgia;
+}
+
+:root {
+  --background: var(--color-background);
+  --foreground: var(--color-foreground);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer components {
+  .cinematic-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .cinematic-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .glass-nav {
+    @apply bg-black/70 backdrop-blur-xl border-b border-white/5;
+  }
+  
+  .stroke-text {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+    color: transparent;
+  }
+}
