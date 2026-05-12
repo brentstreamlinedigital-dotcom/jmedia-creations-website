@@ -1,10 +1,8 @@
 import type { NextConfig } from "next";
-import { initOpenNextCloudflare } from "@opennextjs/cloudflare";
-
-initOpenNextCloudflare();
+import { defineCloudflareConfig } from "@opennextjs/cloudflare";
 
 const nextConfig: NextConfig = {
   /* config options here */
 };
 
-export default nextConfig;
+export default defineCloudflareConfig(nextConfig as any);

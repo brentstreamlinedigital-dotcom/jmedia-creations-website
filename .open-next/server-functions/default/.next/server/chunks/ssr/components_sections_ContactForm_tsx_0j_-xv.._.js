@@ -1,0 +1,3 @@
+module.exports=[266,a=>{"use strict";var b=a.i(87924),c=a.i(46271);a.s(["ContactForm",0,()=>(0,b.jsx)("div",{className:"bg-neutral-900/30 border border-white/5 self-start relative w-full overflow-hidden min-h-[600px]",children:(0,b.jsx)(c.motion.div,{initial:{opacity:0},animate:{opacity:1},transition:{duration:1},className:"w-full h-full",children:(0,b.jsx)("iframe",{src:"https://forms.fillout.com/t/eCHEg7D6Yrus",width:"100%",height:"700px",frameBorder:"0",title:"JMedia Contact Form",className:"w-full",style:{background:"transparent"}})})})])}];
+
+//# sourceMappingURL=components_sections_ContactForm_tsx_0j_-xv.._.js.map

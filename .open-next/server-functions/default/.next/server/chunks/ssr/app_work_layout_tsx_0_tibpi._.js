@@ -1,0 +1,3 @@
+module.exports=[84826,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function({children:a}){return(0,b.jsx)(b.Fragment,{children:a})},"metadata",0,{title:"Our Work | JMedia Creations Portfolio",description:"Explore our curated brand works across videography, social media, and web design. See how we help brands move people with cinematic storytelling."}])},77554,a=>{a.n(a.i(84826))}];
+
+//# sourceMappingURL=app_work_layout_tsx_0_tibpi._.js.map
