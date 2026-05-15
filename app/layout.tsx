@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Noto_Serif } from "next/font/google";
 import "./globals.css";
+import { GoogleAnalytics } from "@/components/Analytics";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 const notoSerif = Noto_Serif({ subsets: ["latin"], style: ["italic", "normal"], variable: "--font-serif" });
@@ -15,9 +16,12 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const ga_id = process.env.NEXT_PUBLIC_GA_ID;
+
   return (
     <html lang="en" className="dark">
       <body className={`${inter.variable} ${notoSerif.variable} font-sans`}>
+        {ga_id && <GoogleAnalytics ga_id={ga_id} />}
         {children}
       </body>
     </html>
