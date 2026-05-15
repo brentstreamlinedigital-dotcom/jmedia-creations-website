@@ -39,10 +39,10 @@ export const ClientLogos = () => {
         <motion.div 
           animate={{ x: ["0%", "-50%"] }}
           transition={{ duration: 100, repeat: Infinity, ease: "linear" }}
-          className="flex gap-24 md:gap-48 items-center shrink-0"
+          className="flex gap-32 md:gap-64 items-center shrink-0"
         >
           {[...logos, ...logos].map((logo, i) => (
-            <div key={i} className="relative h-20 md:h-28 w-40 md:w-64 shrink-0">
+            <div key={i} className="relative h-24 md:h-36 w-48 md:w-72 shrink-0">
                <Image
                   src={logo.src}
                   alt={logo.name}
