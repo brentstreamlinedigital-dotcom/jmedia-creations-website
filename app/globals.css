@@ -34,7 +34,7 @@
   }
 
   .glass-nav {
-    @apply bg-black/70 backdrop-blur-xl border-b border-white/5;
+    @apply bg-black/70 backdrop-blur-xl;
   }
   
   .stroke-text {

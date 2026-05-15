@@ -13,7 +13,7 @@ export const BrandStatement = () => {
           transition={{ duration: 1.5 }}
           className="text-2xl md:text-[54px] leading-[1.2] font-medium tracking-tight text-neutral-300"
         >
-          We don't just make content. We build brands people actually remember.
+          We don&apos;t just make content. We build brands people actually remember.
         </motion.p>
       </div>
     </section>

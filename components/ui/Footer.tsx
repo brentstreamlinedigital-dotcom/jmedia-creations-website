@@ -8,23 +8,12 @@ export const Footer = () => {
       <div className="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-16 md:gap-8">
         {/* Logo + tagline column */}
         <div className="col-span-1 md:col-span-2 flex flex-col gap-6">
-              <div 
-                className="h-14 md:h-28 w-28 md:w-56 bg-neutral-200"
-                style={{
-                  maskImage: 'url(/logo-dark.png)',
-                  WebkitMaskImage: 'url(/logo-dark.png)',
-                  maskMode: 'luminance',
-                  WebkitMaskMode: 'luminance',
-                  maskSize: 'contain',
-                  WebkitMaskSize: 'contain',
-                  maskRepeat: 'no-repeat',
-                  WebkitMaskRepeat: 'no-repeat',
-                  maskPosition: 'left center',
-                  WebkitMaskPosition: 'left center'
-                } as any}
-              />
-          <p className="text-sm text-neutral-500 max-w-xs leading-relaxed">
-            The South African creative edge, delivered globally. Videography, social media, and web design built to move people.
+              <div className="flex flex-col items-start leading-[0.75] text-white transition-transform duration-500 group-hover:scale-105">
+                <span className="text-3xl md:text-4xl font-[950] tracking-[-0.08em] uppercase">JMedia</span>
+                <span className="text-3xl md:text-4xl font-[950] tracking-[-0.08em] uppercase">Creations</span>
+              </div>
+          <p className="text-sm text-neutral-500 max-w-xs leading-relaxed uppercase tracking-widest font-bold">
+            Live the Moment
           </p>
           <a href="mailto:hello@jmediacreations.com" className="text-sm text-white/60 hover:text-white transition-colors">
             hello@jmediacreations.com
@@ -42,19 +31,6 @@ export const Footer = () => {
               ))}
             </ul>
           </div>
-          <div>
-            <h4 className="text-xs tracking-[0.3em] uppercase text-neutral-500 mb-6 font-bold">Offices</h4>
-            <ul className="space-y-4">
-              <li>
-                <p className="text-[10px] tracking-widest uppercase text-neutral-600">Australia</p>
-                <p className="text-sm text-neutral-400 mt-1">Sydney, NSW</p>
-              </li>
-              <li>
-                <p className="text-[10px] tracking-widest uppercase text-neutral-600">United States</p>
-                <p className="text-sm text-neutral-400 mt-1">New York, NY</p>
-              </li>
-            </ul>
-          </div>
         </div>
       </div>
 
@@ -64,9 +40,14 @@ export const Footer = () => {
            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">YouTube</a>
            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
          </div>
-         <p className="text-[10px] tracking-widest text-neutral-600 uppercase">
-           © JMedia Creations 2026. All rights reserved. ABN 57 630 992 031
-         </p>
+         <div className="flex flex-col md:items-end gap-2">
+           <p className="text-[10px] tracking-widest text-neutral-600 uppercase">
+             © JMedia Creations 2026. All rights reserved.
+           </p>
+           <p className="text-[10px] tracking-widest text-neutral-600 uppercase">
+             Website powered by <a href="https://www.streamlinedigitalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white transition-colors">Streamline Digital Solutions</a>
+           </p>
+         </div>
       </div>
     </footer>
 

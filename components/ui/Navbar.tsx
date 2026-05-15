@@ -31,21 +31,10 @@ export const Navbar = () => {
             className="z-[60] flex items-center group"
             onClick={() => setIsOpen(false)}
           >
-            <div 
-              className="h-14 md:h-28 w-28 md:w-56 bg-white transition-transform duration-500 group-hover:scale-105"
-              style={{
-                maskImage: 'url(/logo-dark.png)',
-                WebkitMaskImage: 'url(/logo-dark.png)',
-                maskMode: 'luminance',
-                WebkitMaskMode: 'luminance',
-                maskSize: 'contain',
-                WebkitMaskSize: 'contain',
-                maskRepeat: 'no-repeat',
-                WebkitMaskRepeat: 'no-repeat',
-                maskPosition: 'left center',
-                WebkitMaskPosition: 'left center'
-              } as any}
-            />
+            <div className="flex flex-col items-center text-center leading-[0.75] text-white transition-transform duration-500 group-hover:scale-105">
+              <span className="text-xl md:text-2xl font-[950] tracking-[-0.08em] uppercase">JMedia</span>
+              <span className="text-xl md:text-2xl font-[950] tracking-[-0.08em] uppercase">Creations</span>
+            </div>
           </Link>
 
           <div className="hidden md:flex items-center gap-10">
@@ -59,7 +48,7 @@ export const Navbar = () => {
               </Link>
             ))}
             <Link href="/contact" className="bg-[#f5f5f0] text-black text-[10px] font-bold tracking-[0.2em] px-6 py-3 uppercase hover:bg-white transition-colors flex items-center gap-2">
-              Let's Talk <span>↗</span>
+              Let&apos;s Talk <span>↗</span>
             </Link>
           </div>
 

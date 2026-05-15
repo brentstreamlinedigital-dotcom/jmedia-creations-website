@@ -6,5 +6,6 @@
   "/favicon.ico/route": "app/favicon.ico/route.js",
   "/page": "app/page.js",
   "/services/page": "app/services/page.js",
+  "/work/[slug]/page": "app/work/[slug]/page.js",
   "/work/page": "app/work/page.js"
 }

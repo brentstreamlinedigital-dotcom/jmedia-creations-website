@@ -22,11 +22,11 @@ export default function ContactPage() {
             <div className="absolute -left-20 top-0 w-80 h-80 bg-primary/5 rounded-full blur-[100px] -z-10 animate-pulse"></div>
             
             <h1 className="text-6xl md:text-[160px] font-black tracking-tighter text-white leading-[0.8] uppercase outline-text relative z-10">
-               Let's<br />Talk.
+               Let&apos;s<br />Talk.
             </h1>
             <div className="flex flex-col gap-6 max-w-md relative z-10">
                 <p className="text-2xl md:text-3xl text-neutral-300 leading-tight font-medium">
-                  Ready to build something different? We're listening.
+                  Ready to build something different? We&apos;re listening.
                 </p>
                 <p className="text-lg text-neutral-500">
                   Connect with JP & the team to start your next cinematic journey.

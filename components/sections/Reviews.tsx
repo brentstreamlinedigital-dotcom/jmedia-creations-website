@@ -40,7 +40,7 @@ export const Reviews = () => {
             <div key={i} className="w-[85vw] md:w-[800px] bg-neutral-900/40 p-8 md:p-20 border border-white/5 flex flex-col justify-between whitespace-normal">
               <div>
                 <p className="text-lg md:text-4xl font-medium tracking-tight text-neutral-300 leading-tight">
-                  "{review.text}"
+                  &quot;{review.text}&quot;
                 </p>
               </div>
               <div className="mt-8 md:mt-12 flex flex-col">

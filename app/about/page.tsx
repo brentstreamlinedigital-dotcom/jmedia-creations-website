@@ -34,11 +34,11 @@ export default function AboutPage() {
           
           <div className="flex flex-col gap-6 md:gap-8">
             <h1 className="text-4xl sm:text-6xl md:text-[100px] font-black tracking-tighter text-white leading-[0.9] uppercase">
-              The<br />Founder's<br />Story
+              The<br />Founder&apos;s<br />Story
             </h1>
             <p className="text-lg md:text-2xl text-neutral-400 leading-relaxed max-w-xl">
               My journey began behind the lens, capturing raw moments. That 
-              videographer's eye for authenticity now fuels JMedia Creations. 
+              videographer&apos;s eye for authenticity now fuels JMedia Creations. 
               I transitioned from capturing scenes to leading a creative powerhouse, 
               always driven by the same hunger to tell real, grounded stories. – JP
             </p>

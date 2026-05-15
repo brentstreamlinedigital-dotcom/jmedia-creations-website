@@ -304,38 +304,6 @@
     "htmlLimitedBots": "[\\w-]+-Google|Google-[\\w-]+|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
-    "default": {
-      "override": {
-        "wrapper": "cloudflare-node",
-        "converter": "edge",
-        "proxyExternalRequest": "fetch",
-        "incrementalCache": "dummy",
-        "tagCache": "dummy",
-        "queue": "dummy",
-        "cdnInvalidation": "dummy"
-      },
-      "routePreloadingBehavior": "none"
-    },
-    "edgeExternals": [
-      "node:crypto"
-    ],
-    "cloudflare": {
-      "useWorkerdCondition": true
-    },
-    "dangerous": {
-      "enableCacheInterception": false
-    },
-    "middleware": {
-      "external": true,
-      "override": {
-        "wrapper": "cloudflare-edge",
-        "converter": "edge",
-        "proxyExternalRequest": "fetch",
-        "incrementalCache": "dummy",
-        "tagCache": "dummy",
-        "queue": "dummy"
-      }
-    },
     "turbopack": {
       "root": "/Users/brent/Documents/JMedia Creations/JMedia Creations Website"
     },

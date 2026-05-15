@@ -6,5 +6,6 @@
   "/favicon.ico/route": "/favicon.ico",
   "/page": "/",
   "/services/page": "/services",
+  "/work/[slug]/page": "/work/[slug]",
   "/work/page": "/work"
 }
