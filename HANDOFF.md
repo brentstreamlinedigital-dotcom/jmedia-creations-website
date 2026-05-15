@@ -8,6 +8,7 @@ A high-end, production-ready agency website for JMedia Creations. The site is fu
 - **Services**: Immersive full-screen sections for each service offering.
 - **About**: Brand narrative and core values with professional portraiture.
 - **Contact**: Functional lead generation form.
+- **Analytics**: Google Analytics 4 (GA4) integrated via environment variables.
 
 ## Key Technical Notes
 - **Tailwind CSS 4**: The project uses the latest Tailwind v4 engine. Configuration is primarily in `globals.css`.
