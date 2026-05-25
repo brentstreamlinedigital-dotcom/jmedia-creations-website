@@ -12,17 +12,17 @@ export default function ServicesPage() {
   const services = [
     {
       title: "VIDEOGRAPHY",
-      image: "/videography.png",
+      image: "/Jmedia videography.jpg",
       desc: "Brand films, reels, and cinematic storytelling that moves people."
     },
     {
       title: "SOCIAL MEDIA",
-      image: "/social.png",
+      image: "/jmedia social media.jpg",
       desc: "Content strategy and community management built for growth."
     },
     {
       title: "WEB DESIGN",
-      image: "/web.png",
+      image: "/jmedia webdev.jpg",
       desc: "Custom landing pages and e-commerce experiences that convert."
     }
   ];

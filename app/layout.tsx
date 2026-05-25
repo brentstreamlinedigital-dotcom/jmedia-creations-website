@@ -7,8 +7,35 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 const notoSerif = Noto_Serif({ subsets: ["latin"], style: ["italic", "normal"], variable: "--font-serif" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://jmedia-creations.com"),
   title: "JMedia Creations | Built Different. Shot Different.",
   description: "A premium cinematic agency building brands people actually remember. Videography, Social Media, and Web Design.",
+  icons: {
+    icon: "/logo-bold-light.png",
+    apple: "/logo-bold-light.png",
+  },
+  openGraph: {
+    title: "JMedia Creations | Built Different. Shot Different.",
+    description: "A premium cinematic agency building brands people actually remember. Videography, Social Media, and Web Design.",
+    url: "https://jmedia-creations.com",
+    siteName: "JMedia Creations",
+    images: [
+      {
+        url: "/logo-bold-stacked.png",
+        width: 1200,
+        height: 630,
+        alt: "JMedia Creations Logo",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "JMedia Creations | Built Different. Shot Different.",
+    description: "A premium cinematic agency building brands people actually remember. Videography, Social Media, and Web Design.",
+    images: ["/logo-bold-stacked.png"],
+  },
 };
 
 export default function RootLayout({
