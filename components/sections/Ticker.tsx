@@ -38,7 +38,7 @@ export const ClientLogos = () => {
       <div className="flex whitespace-nowrap">
         <motion.div 
           animate={{ x: ["0%", "-50%"] }}
-          transition={{ duration: 100, repeat: Infinity, ease: "linear" }}
+          transition={{ duration: 50, repeat: Infinity, ease: "linear" }}
           className="flex gap-32 md:gap-64 items-center shrink-0"
         >
           {[...logos, ...logos].map((logo, i) => (
