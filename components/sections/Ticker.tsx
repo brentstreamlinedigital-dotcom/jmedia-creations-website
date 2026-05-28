@@ -42,7 +42,7 @@ export const ClientLogos = () => {
           className="flex gap-32 md:gap-64 items-center shrink-0"
         >
           {[...logos, ...logos].map((logo, i) => (
-            <div key={i} className="relative h-24 md:h-36 w-48 md:w-72 shrink-0">
+            <div key={i} className="relative h-32 md:h-44 w-56 md:w-80 shrink-0">
                <Image
                   src={logo.src}
                   alt={logo.name}
