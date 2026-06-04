@@ -15,8 +15,8 @@ export const Footer = () => {
           <p className="text-sm text-neutral-500 max-w-xs leading-relaxed uppercase tracking-widest font-bold">
             Live the Moment
           </p>
-          <a href="mailto:hello@jmediacreations.com" className="text-sm text-white/60 hover:text-white transition-colors">
-            hello@jmediacreations.com
+          <a href="mailto:jpfouchemedia@gmail.com" className="text-sm text-white/60 hover:text-white transition-colors">
+            jpfouchemedia@gmail.com
           </a>
         </div>
 

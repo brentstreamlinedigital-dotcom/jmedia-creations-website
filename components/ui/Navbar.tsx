@@ -101,7 +101,7 @@ export const Navbar = () => {
               className="mt-12 pt-12 border-t border-white/5 w-full flex flex-col items-center gap-4"
             >
                <p className="text-[10px] tracking-widest text-neutral-500 uppercase">New Business</p>
-               <a href="mailto:hello@jmediacreations.com" className="text-white font-bold tracking-tight">hello@jmediacreations.com</a>
+               <a href="mailto:jpfouchemedia@gmail.com" className="text-white font-bold tracking-tight">jpfouchemedia@gmail.com</a>
             </motion.div>
           </motion.div>
         )}
