@@ -34,9 +34,18 @@ export default function ContactPage() {
             </div>
             
             <div className="flex gap-6 mt-10 relative z-10">
-               {["LinkedIn", "Instagram", "Twitter"].map(social => (
-                 <a key={social} href="#" className="text-neutral-500 hover:text-white transition-colors text-xs uppercase tracking-widest font-bold">
-                   {social}
+               {[
+                 { name: "LinkedIn", href: "https://www.linkedin.com/in/jpfouche/" },
+                 { name: "Instagram", href: "https://www.instagram.com/jpfouche.media/" },
+               ].map(social => (
+                 <a
+                   key={social.name}
+                   href={social.href}
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   className="text-neutral-500 hover:text-white transition-colors text-xs uppercase tracking-widest font-bold"
+                 >
+                   {social.name}
                  </a>
                ))}
             </div>
@@ -44,7 +53,7 @@ export default function ContactPage() {
             {/* Video teaser */}
             <div className="mt-20 relative w-full aspect-video overflow-hidden border border-white/5 group">
                <video 
-                  src="/hero-reel.mp4" 
+                  src="/showreel-hero.mp4"
                   autoPlay 
                   muted 
                   loop 

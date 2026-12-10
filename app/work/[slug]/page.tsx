@@ -119,15 +119,43 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         </section>
       )}
 
+      {/* Films */}
+      {project.films && project.films.length > 0 && (
+        <section className="pt-24 px-6 md:px-12 max-w-[1400px] mx-auto space-y-12">
+          <h3 className="text-3xl md:text-4xl font-black uppercase tracking-tighter">Films</h3>
+          <div className={`grid grid-cols-1 gap-8 ${project.films.length > 1 ? 'md:grid-cols-2' : ''}`}>
+            {project.films.map((film) => (
+              <figure key={film.src} className="space-y-4">
+                <div className="relative aspect-video overflow-hidden rounded-xl border border-white/5 bg-neutral-900">
+                  <video
+                    src={film.src}
+                    poster={film.poster}
+                    controls
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    className="absolute inset-0 w-full h-full object-cover"
+                  />
+                </div>
+                <figcaption className="text-sm uppercase tracking-[0.3em] text-neutral-400 font-bold">{film.title}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Gallery */}
       <section className="py-24 px-6 md:px-12 max-w-[1400px] mx-auto space-y-12">
         <h3 className="text-3xl md:text-4xl font-black uppercase tracking-tighter">Selected Visuals</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className={`grid grid-cols-1 gap-8 ${project.galleryLayout === 'portrait' ? 'sm:grid-cols-2 lg:grid-cols-3' : 'md:grid-cols-2'}`}>
            {project.gallery.map((img, idx) => (
-             <div 
-               key={idx} 
+             <div
+               key={idx}
                className={`relative overflow-hidden rounded-xl border border-white/5 bg-neutral-900 ${
-                 idx % 3 === 0 ? 'md:col-span-2 aspect-[16/9]' : 'aspect-square md:aspect-[4/5]'
+                 project.galleryLayout === 'portrait'
+                   ? 'aspect-[4/5]'
+                   : idx % 3 === 0 ? 'md:col-span-2 aspect-[16/9]' : 'aspect-square md:aspect-[4/5]'
                }`}
              >
                <Image 

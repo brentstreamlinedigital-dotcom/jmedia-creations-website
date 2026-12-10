@@ -5,6 +5,8 @@ import { BrandStatement, ClientLogos } from "@/components/sections/Ticker";
 import { Navbar } from "@/components/ui/Navbar";
 import { Footer } from "@/components/ui/Footer";
 import { Reviews } from "@/components/sections/Reviews";
+import { WorkShowcase } from "@/components/sections/WorkShowcase";
+import { Capabilities } from "@/components/sections/Capabilities";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
@@ -13,67 +15,16 @@ import { projects } from "@/lib/projects";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-black overflow-x-hidden">
+    // overflow-x-clip (not hidden) so the hero's sticky stage can pin while scrolling
+    <main className="min-h-screen bg-black overflow-x-clip">
       <Navbar />
       <Hero />
       <BrandStatement />
       <ClientLogos />
 
-      {/* Portfolio Grid */}
-      <section className="py-20 md:py-32 px-6 md:px-12 bg-black">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 max-w-[1400px] mx-auto auto-rows-[300px] md:auto-rows-[450px]">
-          {projects.map((project, i) => (
-            <Link 
-              href={`/work/${project.slug}`} 
-              key={project.slug} 
-              className={`relative overflow-hidden group bg-neutral-900 rounded-xl border border-white/5 shadow-2xl ${
-                project.size === "large" ? "lg:col-span-8" : 
-                project.size === "vertical" ? "lg:col-span-4 lg:row-span-2" :
-                project.size === "wide" ? "lg:col-span-8" :
-                "lg:col-span-4"
-              }`}
-            >
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: i * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                viewport={{ once: true }}
-                className="w-full h-full"
-              >
-                {project.heroVideo ? (
-                  <video
-                    src={project.heroVideo}
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-105"
-                  />
-                ) : (
-                  <Image 
-                    src={project.heroImage} 
-                    alt={project.title} 
-                    fill 
-                    className={`object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-105 ${
-                      project.position === 'top' ? 'object-top' : 'object-center'
-                    }`}
-                  />
-                )}
-                {/* Premium Gradient Overlays */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-700"></div>
-                
-                <div className="absolute bottom-8 md:bottom-12 left-8 md:left-12 z-10 transition-transform duration-700 group-hover:translate-x-2">
-                  <span className="text-[10px] tracking-[0.4em] uppercase text-white/50 mb-3 block font-bold">{project.category}</span>
-                  <h3 className="text-2xl md:text-4xl font-black text-white uppercase tracking-tighter leading-none">{project.title}</h3>
-                </div>
+      <WorkShowcase projects={projects} />
 
-                {/* Shine effect on hover */}
-                <div className="absolute inset-0 bg-gradient-to-tr from-white/0 via-white/5 to-white/0 -translate-x-full group-hover:translate-x-full transition-transform duration-[1.2s] ease-in-out"></div>
-              </motion.div>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <Capabilities />
 
       <Reviews />
 
