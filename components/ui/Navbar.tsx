@@ -16,7 +16,7 @@ export const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navLinks = ["WORK", "SERVICES", "ABOUT", "CONTACT"];
+  const navLinks = ["WORK", "SERVICES", "STORE", "ABOUT", "CONTACT"];
 
   return (
     <>

@@ -64,7 +64,7 @@ export const services: Service[] = [
     tagline: "Sites that tell your story and convert.",
     description:
       "Custom websites and landing pages that tell your brand's story, show off your work and turn visitors into enquiries. Built fast, mobile-first and easy to keep up to date.",
-    image: "/Portfolio/Graft (Streamline)/Graft Website Hero.png",
+    image: "/Portfolio/Graft (Streamline)/Graft Website Hero.jpg",
     imagePosition: "left center",
   },
 ];

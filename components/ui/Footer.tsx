@@ -24,7 +24,7 @@ export const Footer = () => {
           <div>
             <h4 className="text-xs tracking-[0.3em] uppercase text-neutral-500 mb-6 font-bold">Quick links</h4>
             <ul className="space-y-3">
-              {["About", "Work", "Services", "Contact"].map(link => (
+              {["About", "Work", "Services", "Store", "Contact"].map(link => (
                 <li key={link}>
                   <Link href={`/${link.toLowerCase()}`} className="text-sm hover:text-white transition-colors text-neutral-400">{link}</Link>
                 </li>
@@ -37,7 +37,6 @@ export const Footer = () => {
       <div className="max-w-[1400px] mx-auto mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
          <div className="flex gap-8 items-center text-[11px] tracking-widest uppercase text-neutral-500 font-bold">
            <a href="https://www.instagram.com/jpfouche.media/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Instagram</a>
-           <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">YouTube</a>
            <a href="https://www.linkedin.com/in/jpfouche/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
          </div>
          <div className="flex flex-col md:items-end gap-2">

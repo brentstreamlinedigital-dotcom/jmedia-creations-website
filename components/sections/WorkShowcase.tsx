@@ -54,7 +54,11 @@ const WorkCard = ({ project, index }: { project: Project; index: number }) => (
             fill
             sizes="(min-width: 1024px) 33vw, 100vw"
             className={`object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04] ${
-              project.position === "top" ? "object-top" : "object-center"
+              project.position === "top"
+                ? "object-top"
+                : project.position === "left"
+                  ? "object-left"
+                  : "object-center"
             }`}
           />
         )}

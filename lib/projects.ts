@@ -25,7 +25,7 @@ export interface Project {
   films?: { title: string; src: string; poster?: string }[];
   stats?: { label: string, value: string }[];
   size?: "large" | "vertical" | "wide" | "small";
-  position?: "top" | "center" | "bottom";
+  position?: "top" | "center" | "bottom" | "left";
 }
 
 export const projects: Project[] = [
@@ -102,7 +102,7 @@ export const projects: Project[] = [
     title: "Wildclone Taxidermy",
     category: "Craftsmanship",
     description: "A deep dive into the artisanal world of taxidermy, highlighting the intersection of science, art, and nature preservation.",
-    heroImage: "/Portfolio/Wildclone Taxidermy/Website Hero Screenshot.png",
+    heroImage: "/Portfolio/Wildclone Taxidermy/Website Hero Screenshot.jpg",
     client: "Wildclone",
     year: "2025",
     services: ["Web Design", "Brand Identity", "Photography"],
@@ -241,17 +241,17 @@ export const projects: Project[] = [
     title: "Graft",
     category: "Web",
     description: "Modernizing the digital footprint of a creative consultancy with a focus on motion design and user experience.",
-    heroImage: "/Portfolio/Graft (Streamline)/Graft Website Hero.png",
+    heroImage: "/Portfolio/Graft (Streamline)/Graft Website Hero.jpg",
     client: "Graft",
     year: "2025",
     services: ["UI/UX Design", "Next.js Development", "Motion Graphics"],
     challenge: "Graft's previous site was static and failed to reflect their 'active' approach to consultancy.",
     solution: "We built a high-performance Next.js site featuring smooth transitions and a dynamic bento-box portfolio that brings their work to life.",
     gallery: [
-      "/Portfolio/Graft (Streamline)/Graft Website Hero.png"
+      "/Portfolio/Graft (Streamline)/Graft Website Hero.jpg"
     ],
     size: "small",
-    position: "top"
+    position: "left"
   },
   {
     slug: "road-to-desolation",
