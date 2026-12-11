@@ -9,14 +9,14 @@ const notoSerif = Noto_Serif({ subsets: ["latin"], style: ["italic", "normal"], 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jmedia-creations.com"),
   title: "JMedia Creations | Built Different. Shot Different.",
-  description: "A premium cinematic agency building brands people actually remember. Videography, Social Media, and Web Design.",
+  description: "An Eastern Cape creative studio building brands people actually remember. Videography, photography, social media and web design across South Africa.",
   icons: {
     icon: "/logo-bold-light.png",
     apple: "/logo-bold-light.png",
   },
   openGraph: {
     title: "JMedia Creations | Built Different. Shot Different.",
-    description: "A premium cinematic agency building brands people actually remember. Videography, Social Media, and Web Design.",
+    description: "An Eastern Cape creative studio building brands people actually remember. Videography, photography, social media and web design across South Africa.",
     url: "https://jmedia-creations.com",
     siteName: "JMedia Creations",
     images: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "JMedia Creations | Built Different. Shot Different.",
-    description: "A premium cinematic agency building brands people actually remember. Videography, Social Media, and Web Design.",
+    description: "An Eastern Cape creative studio building brands people actually remember. Videography, photography, social media and web design across South Africa.",
     images: ["/logo-bold-stacked.png"],
   },
 };
