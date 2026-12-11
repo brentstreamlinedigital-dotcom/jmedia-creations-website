@@ -15,12 +15,12 @@ const process = [
   {
     title: "Discovery & Brief",
     text: "It starts with a conversation. We get to know your brand, your audience and what the content needs to do, then agree on deliverables, formats and timelines.",
-    image: "/Portfolio/Hybrid Home Games/hg-team.jpg",
+    image: "/Process/discovery-meeting.jpg",
   },
   {
     title: "Planning",
     text: "Shot lists, run sheets and locations are locked in before the day, so every key moment, sponsor and person is accounted for. Travel is no problem.",
-    image: "/Portfolio/PUMA/puma-send-it.jpg",
+    image: "/Process/planning-desk.jpg",
   },
   {
     title: "Shoot Day",
@@ -30,12 +30,12 @@ const process = [
   {
     title: "Edit & Feedback",
     text: "Footage is edited, colour graded and cut for each platform. You review it, we make your changes, and practical advice comes along the way.",
-    image: "/Portfolio/LIV Golf South Africa/liv-dialed-in.jpg",
+    image: "/Process/edit-timeline.jpg",
   },
   {
     title: "Delivery",
     text: "Final files are delivered fast, with same-day turnaround available for events, ready to post, share and use wherever you need them.",
-    image: "/Portfolio/FIFA World Cup 2026/wc-fan-celebrates.jpg",
+    image: "/Capabilities/videography-laptop-zve1.jpg",
   },
 ];
 

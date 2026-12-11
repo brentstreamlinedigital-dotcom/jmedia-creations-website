@@ -11,8 +11,8 @@ import { services } from "@/lib/services";
 // On desktop, hovering a name also switches to it.
 export const Capabilities = () => {
   const sectionRef = useRef<HTMLElement>(null);
-  const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const [active, setActive] = useState(0);
+  const [slide, setSlide] = useState(0);
   const inView = useInView(sectionRef, { margin: "0px 0px -20% 0px" });
 
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start start", "end end"] });
@@ -21,16 +21,14 @@ export const Capabilities = () => {
     setActive((prev) => (prev === idx ? prev : idx));
   });
 
-  // Only the active clip plays (others stay unloaded until their turn), and nothing plays off-screen.
+  // The active service's photos crossfade on a timer; it restarts from the first photo on each switch
+  // and pauses while the section is off-screen.
   useEffect(() => {
-    videoRefs.current.forEach((v, i) => {
-      if (!v) return;
-      if (inView && i === active) {
-        v.play().catch(() => {});
-      } else {
-        v.pause();
-      }
-    });
+    setSlide(0);
+    const count = services[active].homeImages?.length ?? 1;
+    if (!inView || count < 2) return;
+    const id = setInterval(() => setSlide((n) => (n + 1) % count), 3500);
+    return () => clearInterval(id);
   }, [active, inView]);
 
   return (
@@ -48,18 +46,19 @@ export const Capabilities = () => {
             className={`absolute inset-0 transition-opacity duration-700 ease-out ${i === active ? "opacity-100" : "opacity-0"}`}
             aria-hidden="true"
           >
-            {s.video ? (
-              <video
-                ref={(el) => {
-                  videoRefs.current[i] = el;
-                }}
-                src={s.video}
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                className="absolute inset-0 w-full h-full object-cover"
-              />
+            {s.homeImages?.length ? (
+              s.homeImages.map((src, j) => (
+                <Image
+                  key={src}
+                  src={src}
+                  alt=""
+                  fill
+                  sizes="100vw"
+                  className={`object-cover transition-opacity duration-1000 ease-out ${
+                    i !== active ? (j === 0 ? "opacity-100" : "opacity-0") : j === slide % s.homeImages!.length ? "opacity-100" : "opacity-0"
+                  }`}
+                />
+              ))
             ) : (
               <Image
                 src={s.image}

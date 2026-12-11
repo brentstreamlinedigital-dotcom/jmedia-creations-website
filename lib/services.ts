@@ -9,8 +9,8 @@ export interface Service {
   image: string;
   /** CSS object-position for the image crop, e.g. "right center". */
   imagePosition?: string;
-  /** Landscape clip played behind the homepage capabilities list. */
-  video?: string;
+  /** Photos that crossfade behind the homepage capabilities list (falls back to `image`). */
+  homeImages?: string[];
 }
 
 export const services: Service[] = [
@@ -21,7 +21,11 @@ export const services: Service[] = [
     description:
       "Brand films, event recaps and campaign edits shot handheld and on the move, so nothing gets missed. We plan the shots, run the shoot, and edit, colour grade and deliver content in every format you need.",
     image: "/Services/videography-cover.jpg",
-    video: "/Portfolio/LIV Golf South Africa/liv-day1.mp4",
+    homeImages: [
+      "/Capabilities/videography-laptop-zve1.jpg",
+      "/Capabilities/videography-tripod.jpg",
+      "/Capabilities/videography-kit.jpg",
+    ],
   },
   {
     slug: "photography",
@@ -29,7 +33,12 @@ export const services: Service[] = [
     tagline: "Events, athletes, products and people.",
     description:
       "From race day and product launches to team shoots and corporate events, we capture the moments that matter, then edit and deliver a full gallery ready for social, press and print.",
-    image: "/Portfolio/PUMA/puma-hyrox-shoe.jpg",
+    image: "/Capabilities/photography-sworks.jpg",
+    homeImages: [
+      "/Capabilities/photography-hydration.jpg",
+      "/Capabilities/photography-sworks.jpg",
+      "/Capabilities/photography-maap.jpg",
+    ],
   },
   {
     slug: "social-media",
@@ -38,7 +47,7 @@ export const services: Service[] = [
     description:
       "Vertical reels, carousels and short-form edits made for Instagram, TikTok and LinkedIn. Content that feels fresh and current without losing sight of your brand, delivered fast enough to stay relevant.",
     image: "/Services/social-media-cover.jpg",
-    video: "/Portfolio/Hybrid Home Games/home-games-reel.mp4",
+    homeImages: ["/Capabilities/social-pov-rig.jpg", "/Capabilities/social-mud-rider.jpg"],
   },
   {
     slug: "events",
@@ -47,7 +56,7 @@ export const services: Service[] = [
     description:
       "Multi-day tournaments, competitions, festivals and corporate functions. We cover heats, stages, crowds and sponsors in one go, with same-day edits available so you can post while the event is still trending.",
     image: "/Portfolio/FIFA World Cup 2026/wc-team-lineup.jpg",
-    video: "/Portfolio/FIFA World Cup 2026/world-cup-day1.mp4",
+    homeImages: ["/Capabilities/events-ryne-fitness.jpg"],
   },
   {
     slug: "web-design",

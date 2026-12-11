@@ -22,7 +22,7 @@ export default function Home() {
       <BrandStatement />
       <ClientLogos />
 
-      <WorkShowcase projects={projects} />
+      <WorkShowcase projects={projects.filter((p) => !p.hideOnHome)} />
 
       <Capabilities />
 

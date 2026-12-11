@@ -96,18 +96,6 @@ export const WorkShowcase = ({ projects }: { projects: Project[] }) => {
   return (
     <section className="py-24 md:py-40 px-6 md:px-12 bg-black">
       <div className="max-w-[1400px] mx-auto">
-        <div className="flex items-end justify-between gap-6 mb-10 md:mb-14">
-          <h2 className="text-4xl sm:text-5xl md:text-6xl leading-[1.05] font-normal tracking-tight uppercase text-white">
-            Selected Work
-          </h2>
-          <Link
-            href="/work"
-            className="shrink-0 text-sm font-medium tracking-wide uppercase text-white underline underline-offset-4 decoration-white/40 hover:decoration-white transition-colors"
-          >
-            View all work ↗
-          </Link>
-        </div>
-
         <div className="grid grid-cols-1 gap-y-12 lg:grid-cols-3 lg:gap-x-6 lg:items-start">
           {columns.map((column, c) => (
             <div key={c} className={`contents lg:flex lg:flex-col lg:gap-14 ${columnOffset[c]}`}>

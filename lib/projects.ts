@@ -2,6 +2,10 @@ export interface Project {
   slug: string;
   title: string;
   category: string;
+  /** Which Work-page filter tabs (besides "All") this project appears under. */
+  filters: ("Video" | "Photo" | "Web")[];
+  /** Leave off the homepage showcase grid. */
+  hideOnHome?: boolean;
   description: string;
   heroImage: string;
   heroVideo?: string;
@@ -27,6 +31,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     slug: "hyrox-2026",
+    filters: ["Video", "Photo"],
     title: "HYROX 2026",
     category: "Video",
     description: "Capturing the raw intensity and competitive spirit of the world's premier fitness racing event.",
@@ -61,6 +66,7 @@ export const projects: Project[] = [
   },
   {
     slug: "byd-shark-6",
+    filters: ["Video"],
     title: "BYD Shark 6",
     category: "Automotive",
     description: "A coastal vehicle showcase for the BYD Shark 6 plug-in hybrid bakkie, from sweeping drone aerials to close-up design details.",
@@ -92,6 +98,7 @@ export const projects: Project[] = [
   },
   {
     slug: "wildclone-taxidermy",
+    filters: ["Web"],
     title: "Wildclone Taxidermy",
     category: "Craftsmanship",
     description: "A deep dive into the artisanal world of taxidermy, highlighting the intersection of science, art, and nature preservation.",
@@ -112,6 +119,7 @@ export const projects: Project[] = [
   },
   {
     slug: "puma",
+    filters: ["Video"],
     title: "PUMA",
     category: "Fitness / Product",
     description: "A training-focused product shoot putting PUMA's HYROX and running footwear to work in a real gym environment.",
@@ -143,6 +151,7 @@ export const projects: Project[] = [
   },
   {
     slug: "hybrid-performance",
+    filters: ["Video"],
     title: "Hybrid Performance Home Games",
     category: "Event / Fitness",
     description: "Two days of team racing, sled pushes and box jumps at Hybrid Performance's Home Games, celebrating four years of the gym and its community.",
@@ -171,6 +180,7 @@ export const projects: Project[] = [
   },
   {
     slug: "fifa-world-cup-2026",
+    filters: ["Video"],
     title: "FIFA World Cup 2026",
     category: "Event / Sport",
     description: "Following South Africa's supporters to Mexico for the FIFA World Cup 2026, from the team bus and the stands to legends on the pitch in Pachuca.",
@@ -199,6 +209,7 @@ export const projects: Project[] = [
   },
   {
     slug: "liv-golf-south-africa",
+    filters: ["Video"],
     title: "LIV Golf South Africa",
     category: "Event / Sport",
     description: "Tournament-week coverage of LIV Golf South Africa, from the first tee to the fan village stages with the Saxby Twins and DJ Black Coffee.",
@@ -226,6 +237,7 @@ export const projects: Project[] = [
   },
   {
     slug: "graft",
+    filters: ["Web"],
     title: "Graft",
     category: "Web",
     description: "Modernizing the digital footprint of a creative consultancy with a focus on motion design and user experience.",
@@ -240,5 +252,198 @@ export const projects: Project[] = [
     ],
     size: "small",
     position: "top"
+  },
+  {
+    slug: "road-to-desolation",
+    title: "Road to Desolation",
+    category: "Event / Cycling",
+    filters: ["Photo"],
+    hideOnHome: true,
+    description: "Race-day photography from Road to Desolation, capturing the riders through rain, mud and every hard-won kilometre.",
+    heroImage: "/Capabilities/photography-sworks.jpg",
+    client: "Road to Desolation",
+    year: "2026",
+    services: ["Sports Photography", "Social Media Content"],
+    challenge: "Road to Desolation is a race the weather does its best to make harder. The riders come through fast, soaked and covered in mud, and the images had to capture that grit while still working on riders', teams' and sponsors' feeds.",
+    solution: "We stayed close to the course and the riders in the rain, catching race-face profiles, mud-caked kit and quieter moments between efforts, then graded the set with its own look, from warm hydration stops to stark black-and-white portraits, ready to post.",
+    gallery: [
+      "/Capabilities/photography-sworks.jpg",
+      "/Capabilities/photography-hydration.jpg",
+      "/Capabilities/social-mud-rider.jpg",
+      "/Capabilities/photography-maap.jpg"
+    ],
+    galleryLayout: "portrait",
+    size: "small"
+  },
+  {
+    slug: "kolbe-blocks",
+    title: "Kolbe Blocks",
+    category: "Brand / Construction",
+    filters: ["Video", "Photo"],
+    hideOnHome: true,
+    description: "Brand content for Kolbe Blocks, following their blocks and pavers from the factory yard to housing developments across the region.",
+    heroImage: "/Portfolio/Kolbe Blocks/kolbe-40.jpg",
+    cardVideo: "/Portfolio/Kolbe Blocks/kolbe-card.mp4",
+    client: "Kolbe Blocks",
+    year: "2026",
+    services: ["Brand Videography", "Construction Photography", "Drone Cinematography", "Social Media Content"],
+    challenge: "Building materials rarely look exciting on camera. Kolbe needed content that shows the quality of their product and the people behind it, and builds trust with contractors and developers.",
+    solution: "We filmed and photographed across several sites, from cranes offloading pallets and teams laying pavers to finished homes and aerial views of the developments, and cut a vertical brand ad that tells the Kolbe story in under a minute.",
+    gallery: [
+      "/Portfolio/Kolbe Blocks/kolbe-2.jpg",
+      "/Portfolio/Kolbe Blocks/kolbe-13.jpg",
+      "/Portfolio/Kolbe Blocks/kolbe-15.jpg",
+      "/Portfolio/Kolbe Blocks/kolbe-40.jpg",
+      "/Portfolio/Kolbe Blocks/kolbe-26.jpg",
+      "/Portfolio/Kolbe Blocks/kolbe-38.jpg",
+      "/Portfolio/Kolbe Blocks/kolbe-44.jpg"
+    ],
+    size: "small"
+  },
+  {
+    slug: "nmb-film-festival",
+    title: "NMB Film Festival",
+    category: "Event / Film",
+    filters: ["Video", "Photo"],
+    hideOnHome: true,
+    description: "Three days of screenings, talks and red-carpet moments at the Mandela Bay Film Festival.",
+    heroImage: "/Portfolio/NMB Film Festival/filmfest-23.jpg",
+    cardVideo: "/Portfolio/NMB Film Festival/filmfest-card.mp4",
+    client: "Mandela Bay Film Festival",
+    year: "2026",
+    services: ["Event Videography", "Event Photography", "Interviews", "Social Media Content"],
+    challenge: "A festival runs on several tracks at once: morning sessions, panel talks, screenings and evening events. Each day needed its own story, delivered quickly enough to keep the festival's feeds moving.",
+    solution: "We covered all three days, from speakers and packed sessions to the step-and-repeat portraits, and produced daily vertical recaps and guest interviews alongside a full photo set.",
+    gallery: [
+      "/Portfolio/NMB Film Festival/filmfest-4.jpg",
+      "/Portfolio/NMB Film Festival/filmfest-5.jpg",
+      "/Portfolio/NMB Film Festival/filmfest-15.jpg",
+      "/Portfolio/NMB Film Festival/filmfest-21.jpg",
+      "/Portfolio/NMB Film Festival/filmfest-23.jpg",
+      "/Portfolio/NMB Film Festival/filmfest-35.jpg"
+    ],
+    galleryLayout: "portrait",
+    size: "small"
+  },
+  {
+    slug: "nmb-statue-unveil",
+    title: "NMB Stadium Statue Unveil",
+    category: "Event / Sport",
+    filters: ["Video", "Photo"],
+    hideOnHome: true,
+    description: "The unveiling of the new bronze statues outside Nelson Mandela Bay Stadium, and the fans who came out to celebrate them.",
+    heroImage: "/Portfolio/NMB Statue Unveil/statue-1.jpg",
+    cardVideo: "/Portfolio/NMB Statue Unveil/statue-card.mp4",
+    client: "Nelson Mandela Bay Stadium",
+    year: "2026",
+    services: ["Event Videography", "Event Photography", "Interviews", "Social Media Content"],
+    challenge: "The unveiling was a formal moment with speeches and guests, followed by a public weekend as fans came to see the statues. The coverage had to honour the occasion and capture the excitement.",
+    solution: "We filmed the reveal, the speeches and artist interviews, then returned for the weekend to capture supporters posing with the statues, and delivered vertical edits and a full photo set.",
+    gallery: [
+      "/Portfolio/NMB Statue Unveil/statue-1.jpg",
+      "/Portfolio/NMB Statue Unveil/statue-17.jpg",
+      "/Portfolio/NMB Statue Unveil/statue-18.jpg",
+      "/Portfolio/NMB Statue Unveil/statue-10.jpg",
+      "/Portfolio/NMB Statue Unveil/statue-28.jpg",
+      "/Portfolio/NMB Statue Unveil/statue-27.jpg"
+    ],
+    size: "small"
+  },
+  {
+    slug: "pin-high-golf-club",
+    title: "The Tag Tour",
+    category: "Event / Golf",
+    filters: ["Video", "Photo"],
+    hideOnHome: true,
+    description: "Pin High Golf Club's Tag Tour: a weekend of golf, team kit and good company on the coast.",
+    heroImage: "/Portfolio/Pin High Golf Club/pinhigh-17.jpg",
+    heroVideo: "/Portfolio/Pin High Golf Club/pinhigh-card.mp4",
+    client: "Pin High Golf Club",
+    year: "2026",
+    services: ["Event Videography", "Event Photography", "Interviews"],
+    challenge: "A golf day is mostly waiting between shots. The content had to capture the personality of the Tag Tour and the friendly rivalry, not just a run of swings.",
+    solution: "We followed the groups around the course over two days, catching the swings, the celebrations and the kit, and cut a highlight film alongside player interviews and a full photo set.",
+    gallery: [
+      "/Portfolio/Pin High Golf Club/pinhigh-17.jpg",
+      "/Portfolio/Pin High Golf Club/pinhigh-6.jpg",
+      "/Portfolio/Pin High Golf Club/pinhigh-21.jpg",
+      "/Portfolio/Pin High Golf Club/pinhigh-26.jpg",
+      "/Portfolio/Pin High Golf Club/pinhigh-10.jpg"
+    ],
+    size: "small"
+  },
+  {
+    slug: "rocco-torro",
+    title: "Rocco Torro",
+    category: "Brand / Hospitality",
+    filters: ["Video", "Photo"],
+    hideOnHome: true,
+    description: "An agave spirit tasting evening for Rocco Torro in St Francis, from golden-hour pours to the final toast.",
+    heroImage: "/Portfolio/Rocco Torro/rocco-37.jpg",
+    cardVideo: "/Portfolio/Rocco Torro/rocco-card.mp4",
+    client: "Rocco Torro",
+    year: "2026",
+    services: ["Brand Videography", "Product Photography", "Event Photography", "Drone Cinematography"],
+    challenge: "Rocco Torro wanted to launch the feel of its spirits as much as the taste: premium, smooth and relaxed. The content had to sell the experience to people who weren't in the room.",
+    solution: "We shot the tasting from first light to evening: drone views of the coast, slow-motion pours, guests' reactions and the bottles themselves. We then cut a 15-second social ad and short product loops, plus a full photo set.",
+    gallery: [
+      "/Portfolio/Rocco Torro/rocco-37.jpg",
+      "/Portfolio/Rocco Torro/rocco-5.jpg",
+      "/Portfolio/Rocco Torro/rocco-38.jpg",
+      "/Portfolio/Rocco Torro/rocco-1.jpg",
+      "/Portfolio/Rocco Torro/rocco-25.jpg",
+      "/Portfolio/Rocco Torro/rocco-36.jpg"
+    ],
+    galleryLayout: "portrait",
+    size: "small"
+  },
+  {
+    slug: "vinimark-padel",
+    title: "Vinimark Padel Day",
+    category: "Corporate / Sport",
+    filters: ["Video", "Photo"],
+    hideOnHome: true,
+    description: "A corporate padel day for Vinimark, from rallies on court to prizes and drinks afterwards.",
+    heroImage: "/Portfolio/Vinimark Padel/vinimark-25.jpg",
+    cardVideo: "/Portfolio/Vinimark Padel/vinimark-card.mp4",
+    client: "Vinimark",
+    year: "2026",
+    services: ["Event Videography", "Event Photography", "Social Media Content"],
+    challenge: "Corporate days are about the people as much as the sport. Vinimark needed content that shows the energy on court and the team spirit off it.",
+    solution: "We moved between the courts and the after-party, catching the rallies, the laughs and the prize-giving, and delivered a vertical recap and a full photo set.",
+    gallery: [
+      "/Portfolio/Vinimark Padel/vinimark-1.jpg",
+      "/Portfolio/Vinimark Padel/vinimark-3.jpg",
+      "/Portfolio/Vinimark Padel/vinimark-18.jpg",
+      "/Portfolio/Vinimark Padel/vinimark-24.jpg",
+      "/Portfolio/Vinimark Padel/vinimark-25.jpg",
+      "/Portfolio/Vinimark Padel/vinimark-33.jpg"
+    ],
+    galleryLayout: "portrait",
+    size: "small"
+  },
+  {
+    slug: "vetfontein",
+    title: "Vetfontein",
+    category: "Lifestyle / Travel",
+    filters: ["Video", "Photo"],
+    hideOnHome: true,
+    description: "A farm getaway at Vetfontein: dirt bikes, quads, horses and golden evenings by the dam.",
+    heroImage: "/Portfolio/Vetfontein/vetfontein-15.jpg",
+    heroVideo: "/Portfolio/Vetfontein/vetfontein-card.mp4",
+    client: "Vetfontein",
+    year: "2026",
+    services: ["Lifestyle Videography", "Drone Cinematography", "Photography"],
+    challenge: "Vetfontein's appeal is space and freedom, which is hard to show in a single shot. The content had to make people want to pack the bakkie and go.",
+    solution: "We combined sweeping drone passes over the veld with POV riding, family moments and sunset light on the dam, and cut a teaser along with longer films and a full photo set.",
+    gallery: [
+      "/Portfolio/Vetfontein/vetfontein-15.jpg",
+      "/Portfolio/Vetfontein/vetfontein-1.jpg",
+      "/Portfolio/Vetfontein/vetfontein-4.jpg",
+      "/Portfolio/Vetfontein/vetfontein-46.jpg",
+      "/Portfolio/Vetfontein/vetfontein-8.jpg",
+      "/Portfolio/Vetfontein/vetfontein-30.jpg"
+    ],
+    size: "small"
   }
 ];
